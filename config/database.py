@@ -10,7 +10,7 @@ DB_CONFIG = {
     "host":           "be5bmntqvmjb45dbc68h-mysql.services.clever-cloud.com",
     "user":           "ufrsewvahgrdaghy",
     "password":       "UxDnJbPxibZaLwBC6Xt1",
-    "database":       "ufrsewvahgrdaghy",
+    "database":       "be5bmntqvmjb45dbc68h",
     "port":           3306,
     "autocommit":     True,
     "connect_timeout": 10,
